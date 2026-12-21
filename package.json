@@ -9,7 +9,7 @@
   "author": "satellitestudio",
   "license": "ISC",
   "dependencies": {
-    "@babel/runtime": "^7.7.2",
+    "@babel/runtime": "^7.26.10",
     "@mapbox/mapbox-gl-native": "^5.0.2",
     "request": "^2.88.2",
     "request-promise": "^4.2.6",
